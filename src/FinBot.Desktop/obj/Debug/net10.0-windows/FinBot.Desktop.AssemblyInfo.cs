@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FinBot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("0.0.1.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("0.0.1+abd478b1eab7796bfab8563ef33ebc5272c82892")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("0.0.1+3b70d621c933be8f744cc63475e15b1a2faaae76")]
 [assembly: System.Reflection.AssemblyProductAttribute("FinBot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FinBot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("0.0.1.0")]
